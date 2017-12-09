@@ -1,6 +1,7 @@
 # Haskell
 Studying + Revision 
 
+[Lab 1](https://github.com/ShahSheel/Haskell/blob/master/Lab1/lab1.hs)
 
 1. Find in the notes the functions fortytwo and infinity, and test them. (Control-C might
 be needed to stop the computation if you test infinity alone). What is the value of fortytwo
